@@ -6,6 +6,16 @@ Developed an interactive **Credit Card Financial Dashboard using Microsoft Power
 
 The project focuses on transforming raw financial data into meaningful business insights through data cleaning, data modeling, SQL queries, and interactive visualizations.
 
+## 📷 Dashboard Preview
+
+<p align="center">
+  <img src="images/transaction-dashboard.png" alt="Credit Card Transaction Report" width="100%">
+</p>
+
+<p align="center">
+  <img src="images/customer-dashboard.png" alt="Credit Card Customer Report" width="100%">
+</p>
+
 ## 🎯 Project Objectives
 
 - Analyze credit card revenue and transaction performance.
@@ -85,16 +95,6 @@ The project focuses on transforming raw financial data into meaningful business 
 **5. Credit Risk Analysis**
 - The overall delinquency rate was 6.06%.
 - Monitoring delinquency trends can help identify potential credit risk and improve collection strategies.
-
-## 📷 Dashboard Preview
-
-Add your Power BI dashboard screenshots here.
-
-```markdown
-![Credit Card Transaction Dashboard](images/transaction-dashboard.png)
-
-![Credit Card Customer Dashboard](images/customer-dashboard.png)
-```
 
 ## ⚙️ Project Workflow
 
